@@ -2,7 +2,7 @@ Welcome to the CypressDemo wiki!
 
 Folder Structure
 
-``
+```
 --e2e(main)___Test__
 	            |__spec.cy.js
 
@@ -34,4 +34,4 @@ Folder Structure
 --cypress.config.js
 --package-lock.json
 --package.json
-``
+```
