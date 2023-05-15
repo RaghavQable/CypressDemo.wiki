@@ -1,4 +1,4 @@
-Welcome to the CypressDemo wiki!
+Welcome to the Cypress-core wiki!
 
 Folder Structure
 
