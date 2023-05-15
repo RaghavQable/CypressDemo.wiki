@@ -1,5 +1,9 @@
 Welcome to the CypressDemo wiki!
 
+Folder Structure
+
+`something`
+
 --e2e(main)___Test__
 	            |__spec.cy.js
 
