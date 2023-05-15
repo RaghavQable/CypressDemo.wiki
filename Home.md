@@ -1,8 +1,8 @@
 Welcome to the CypressDemo wiki!
 
 Folder Structure
-`
---e2e(main)___Test__
+
+`--e2e(main)___Test__
 	            |__spec.cy.js
 
 --fixture__
